@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delta X Key System</title>
+</head>
+<body style="text-align:center;font-family:Arial;">
+    <h1>Delta X Key System</h1>
+    <p>Nhấn nút bên dưới để nhận key.</p>
+
+    <button onclick="showKey()">Lấy Key</button>
+
+    <p id="key"></p>
+
+    <script>
+        function showKey() {
+            document.getElementById("key").innerHTML = "KEY-123456";
+        }
+    </script>
+</body>
+</html>
